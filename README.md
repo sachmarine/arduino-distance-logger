@@ -4,6 +4,8 @@ I also built a website using DRAFTER where users can configure logging sessions,
 
 Website: https://sachmarine.github.io/arduino-distance-logger/
 
+VIDEO DEMONSTRATION: https://youtu.be/aah21CZzrYk?si=imTH_HqhFUA1Qemu
+
 ## Features:
 
 Collects real distance measurements from an Arduino ultrasonic sensor.
